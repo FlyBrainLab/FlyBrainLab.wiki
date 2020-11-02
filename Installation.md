@@ -36,5 +36,5 @@ The JSON Schema for the server setup is specified in [plugin.json here](https://
 | `USER.secret`| string | yes | Password associated with the `user` |
 | `SERVER.IP` | string | yes | URL of the crossbar processor to connect to |
 | `SERVER.dataset` | array<string> | yes | Dataset names to connect to in the server backend |
-| `SERVER.realm` | string | yes | Crossbar realm |
+| `SERVER.realm` | string | yes | Crossbar realm, `realm1` should be the value for most cases |
 | `DEBUG.debug` | boolean | no | |
