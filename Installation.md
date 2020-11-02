@@ -12,4 +12,29 @@ The UI should then look like this:
 For more details on how to fill the various fields, read the subsection below.
 
 ### Manual Server Setup
-For adding new servers, take a look at [plugin.json here](https://github.com/FlyBrainLab/NeuroMynerva/blob/master/schema/plugin.json#L118). You can add your server as a new entry to the list of dictionaries and fill in the various connection details. Depending on your server settings, you will want to change "IP" (url of the processor to connect to), "dataset" (the database name to connect to in the server backend), "user" (username to use in the connection attempt) and "secret" (the password associated with the "user").
+The UI for server setup shown in the previous section visualizes a JSON Schema (see section below).
+
+To add a new server to the list, you can either:
+1) Use the UI to add a new entry and populate the fields according to the schema,
+2) Use the JupyterLab's settings UI to specify the new entry as a dictionary.
+![](https://github.com/FlyBrainLab/Tutorials/blob/master/tutorials/getting_started/images/setup_serverc.png)
+
+### Server Setup Schema
+The JSON Schema for the server setup is specified in [plugin.json here](https://github.com/FlyBrainLab/NeuroMynerva/blob/master/schema/plugin.json#L118). 
+
+|Property | type | required | description|
+| ------- | ---- | -------- | ---------- |
+| `NAME` | string | yes | Name of the server |
+| `AUTH.ssl` | boolean | yes | Whether to connect over ssl|
+| `AUTH.authentication` | boolean | yes | Whether to authenticate |
+| `AUTH.cert` | string | no | |
+| `AUTH.key` | string | no | |
+| `AUTH.chain-cert` | string | no | |
+| `AUTH.ca_cert_file` | string | no | |
+| `AUTH.intermediate_cert_file` | string | no| |
+| `USER.user` | string | yes| Username to use in the connection attempt |
+| `USER.secret`| string | yes | Password associated with the `user` |
+| `SERVER.IP` | string | yes | URL of the crossbar processor to connect to |
+| `SERVER.dataset` | array<string> | yes | Dataset names to connect to in the server backend |
+| `SERVER.realm` | string | yes | Crossbar realm |
+| `DEBUG.debug` | boolean | no | |
