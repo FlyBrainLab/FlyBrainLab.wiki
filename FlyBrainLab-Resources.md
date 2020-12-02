@@ -49,8 +49,8 @@ Default datasets in the FlyBrainLab platform are:
 Additionally, we provide a **Datasets Version Tracker** (_coming soon_) which includes information about the default datasets.
 
 ### Troubleshooting
-We encourage user to submit issue in our [main issue tracker](https://github.com/FlyBrainLab/FlyBrainLab/issues) or use our [gitter](https://gitter.im/FlyBrainLab/community).
-For issues/questions specific to a particular component, user can also utilize the issue trackers associated with every repository listed in [_Repositories_](#repositories).
+We encourage users to submit issues to our [main issue tracker](https://github.com/FlyBrainLab/FlyBrainLab/issues) or use our [gitter](https://gitter.im/FlyBrainLab/community).
+For issues or questions specific to a particular component, users can also utilize the issue trackers associated with every repository listed in [_Repositories_](#repositories).
 
 ### Relevant Links
 * Fruit Fly Brain Observatory (FFBO): [Website](http://www.fruitflybrain.org)
