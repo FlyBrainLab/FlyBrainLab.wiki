@@ -1,13 +1,11 @@
 | [Wikis](#wikis) | [Repositories](#repositories) | [Docs & Tutorials](#documentation--tutorials) | [Manuscripts & Talks](#manuscripts--talks)  | [Datasets](#datasets) | [Troubleshooting](#troubleshooting) | [Links](#relevant-links) | 
 
-_Last updated_: Dec. 1st 2020
-
 ### Wikis
-* FlyBrainLab overall [Wiki](https://github.com/FlyBrainLab/FlyBrainLab/wiki)
+* FlyBrainLab Platform [Wiki](https://github.com/FlyBrainLab/FlyBrainLab/wiki)
 * User Front-end (NeuroMynerva) [Wiki](https://github.com/FlyBrainLab/NeuroMynerva/wiki/API-Reference)
 
-### Installations
-Refer to the [installation](https://github.com/FlyBrainLab/FlyBrainLab#1-installation) section in this repository.
+### Installation
+Refer to the [Installation](https://github.com/FlyBrainLab/FlyBrainLab#1-installation) section in this repository.
 
 ### Repositories
 * FlyBrainLab Entry Point: [GitHub](https://github.com/FlyBrainLab/FlyBrainLab)
@@ -41,7 +39,7 @@ Latest tutorials can be found in the [FlyBrainLab/Tutorials](https://github.com/
 _Coming soon_
 
 ### Datasets
-We’ve included a few publically available datasets in the NeuroArch database for easy accessbility. Users
+We’ve included a few publicly available datasets in the NeuroArch database for easy accessibility. Users
 can also load and use custom datasets with their local FlyBrainLab installations.
 Default datasets in the FlyBrainLab platform are:
 * FlyCircuit Adult Data (NTHU): [Reference](http://flycircuit.tw/)
