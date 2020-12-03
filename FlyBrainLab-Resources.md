@@ -22,7 +22,7 @@ Refer to the [Installation](https://github.com/FlyBrainLab/FlyBrainLab#1-install
 ### Documentation & Tutorials
 Latest tutorials can be found in the [FlyBrainLab/Tutorials](https://github.com/FlyBrainLab/Tutorials) repository.
 * Usage
-    - Basic Usages: [Notebooks](https://github.com/FlyBrainLab/Tutorials/tree/master/tutorials/getting_started)
+    - Basic Usage: Getting Started [Notebooks](https://github.com/FlyBrainLab/Tutorials/tree/master/tutorials/getting_started)
     - Generating Diagrams with FlyBrainLab: [Notebook](https://github.com/FlyBrainLab/Tutorials/blob/master/tutorials/diagram_generation_tutorial/generate_diagram.ipynb)
     - Loading Data into FBL: Structure of Retrieved Data and Loading SWC Files
 : [Notebook](https://github.com/FlyBrainLab/Tutorials/blob/master/tutorials/swc_loading_tutorial/swc_loading.ipynb)
