@@ -8,15 +8,17 @@
 Refer to the [Installation](https://github.com/FlyBrainLab/FlyBrainLab#1-installation) section in this repository.
 
 ### Repositories
-* FlyBrainLab Entry Point: [GitHub](https://github.com/FlyBrainLab/FlyBrainLab)
-* FlyBrainLab Docker Image: [DockerHub](https://hub.docker.com/r/fruitflybrain/fbl)
-* User Frontend (`NeuroMynerva`): [GitHub](https://github.com/FlyBrainLab/NeuroMynerva)
-* User Backend (`FBLClient`): [GitHub](https://github.com/FlyBrainLab/FBLClient)
-* Server Backend Entry Point (`ffbo.launcher`): [GitHub](https://github.com/fruitflybrain/ffbo.launcher)
-* Server Backend Components:
-  - Execution Engine (`Neurokernel`): [GitHub](https://github.com/neurokernel)
-  - Database (`NeuroArch`): [GitHub](https://github.com/fruitflybrain/neuroarch)
-  - Natural Language Query to Database (`ffbo.nlp_component`): [GitHub](https://github.com/fruitflybrain/ffbo.nlp_component)
+
+|Repository|Utility|Link|
+|----------|----|----|
+|FlyBrainLab Entry Point | Docs & Wikis|[GitHub](https://github.com/FlyBrainLab/FlyBrainLab)|
+|FlyBrainLab Docker Image| Full Installation | [DockerHub](https://hub.docker.com/r/fruitflybrain/fbl)|
+|`NeuroMynerva`| User Frontend | [GitHub](https://github.com/FlyBrainLab/NeuroMynerva)|
+|Interface with Server Backend (`FBLClient`)| User Backend |[GitHub](https://github.com/FlyBrainLab/FBLClient)|
+|`ffbo.launcher`| Server Backend Launcher | [GitHub](https://github.com/fruitflybrain/ffbo.launcher)|
+|Execution Engine (`Neurokernel`)| Server Backend Component| [GitHub](https://github.com/neurokernel)|
+|Database (`NeuroArch`)| Server Backend Component|[GitHub](https://github.com/fruitflybrain/neuroarch)|
+|Natural Language Query to NeuroArch (`ffbo.nlp_component`)| Server Backend Component|[GitHub](https://github.com/fruitflybrain/ffbo.nlp_component)|
 
 
 ### Documentation & Tutorials
