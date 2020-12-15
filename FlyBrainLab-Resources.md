@@ -13,8 +13,8 @@ Refer to the [Installation](https://github.com/FlyBrainLab/FlyBrainLab#1-install
 |----------|----|----|
 |FlyBrainLab Entry Point | Docs & Wikis|[GitHub](https://github.com/FlyBrainLab/FlyBrainLab)|
 |FlyBrainLab Docker Image| Docker Image for FlyBrainLab | [DockerHub](https://hub.docker.com/r/fruitflybrain/fbl)|
-|`NeuroMynerva`| User Frontend | [GitHub](https://github.com/FlyBrainLab/NeuroMynerva)|
-|Interface with Server Backend (`FBLClient`)| User Backend |[GitHub](https://github.com/FlyBrainLab/FBLClient)|
+|NeuroMynerva| User Frontend | [GitHub](https://github.com/FlyBrainLab/NeuroMynerva)|
+|FBLClient| User Backend |[GitHub](https://github.com/FlyBrainLab/FBLClient)|
 |Neurokernel| Computing Engine| [GitHub](https://github.com/neurokernel)|
 |NeuroArch| Graph Database|[GitHub](https://github.com/fruitflybrain/neuroarch)|
 |FFBO Processor|Server Backend Component|[GitHub](https://github.com/fruitflybrain/ffbo.processor)|
