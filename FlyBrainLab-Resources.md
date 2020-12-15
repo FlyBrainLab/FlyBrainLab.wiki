@@ -15,11 +15,12 @@ Refer to the [Installation](https://github.com/FlyBrainLab/FlyBrainLab#1-install
 |FlyBrainLab Docker Image| Full Installation | [DockerHub](https://hub.docker.com/r/fruitflybrain/fbl)|
 |`NeuroMynerva`| User Frontend | [GitHub](https://github.com/FlyBrainLab/NeuroMynerva)|
 |Interface with Server Backend (`FBLClient`)| User Backend |[GitHub](https://github.com/FlyBrainLab/FBLClient)|
-|`ffbo.launcher`| Server Backend Launcher | [GitHub](https://github.com/fruitflybrain/ffbo.launcher)|
-|Execution Engine (`Neurokernel`)| Server Backend Component| [GitHub](https://github.com/neurokernel)|
-|Database (`NeuroArch`)| Server Backend Component|[GitHub](https://github.com/fruitflybrain/neuroarch)|
-|Natural Language Query to NeuroArch (`ffbo.nlp_component`)| Server Backend Component|[GitHub](https://github.com/fruitflybrain/ffbo.nlp_component)|
-
+|Neurokernel| Computing Engine| [GitHub](https://github.com/neurokernel)|
+|NeuroArch| Graph Database|[GitHub](https://github.com/fruitflybrain/neuroarch)|
+|FFBO Processor|Server Backend Component|[GitHub](https://github.com/fruitflybrain/ffbo.processor)|
+|NeuroArch Server|Server Backend Component|[GitHub](https://github.com/fruitflybrain/ffbo.neuroarch_component)|
+|NLP Server|Server Backend Component|[GitHub](https://github.com/fruitflybrain/ffbo.nlp_component)|
+|Neurokernel Server|Server Backend Component|[GitHub](https://github.com/fruitflybrain/ffbo.neurokernel_component)|
 
 ### Documentation & Tutorials
 Latest tutorials can be found in the [FlyBrainLab/Tutorials](https://github.com/FlyBrainLab/Tutorials) repository.
@@ -48,7 +49,8 @@ Default datasets in the FlyBrainLab platform are:
 * Larva L1EM Data: [Reference](https://l1em.catmaid.virtualflybrain.org/)
 * Hemibrain Adult Data (`v1.1`): [Reference](https://www.janelia.org/project-team/flyem/hemibrain)
 * Medulla 7 Column Data: [Reference](https://github.com/janelia-flyem/ConnectomeHackathon2015)
-Additionally, we provide a **Datasets Version Tracker** (_coming soon_) which includes information about the default datasets.
+
+Additionally, we provide a [**Datasets Version Tracker**](https://github.com/FlyBrainLab/datasets) which includes information about and download links for NeuroArch database.
 
 ### Troubleshooting
 We encourage users to submit issues to our [main issue tracker](https://github.com/FlyBrainLab/FlyBrainLab/issues) or use our [gitter](https://gitter.im/FlyBrainLab/community).
