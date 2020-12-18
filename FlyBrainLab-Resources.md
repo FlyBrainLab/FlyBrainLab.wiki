@@ -33,8 +33,8 @@ Latest tutorials can be found in the [FlyBrainLab/Tutorials](https://github.com/
 * Data Loading
     - _in vivo_ Antenna Recording (electrophysiology): [Notebook](https://github.com/FlyBrainLab/Tutorials/blob/master/tutorials/osn_ephys_tutorial/OSN_ephys_tutorial.ipynb)
 
-### Manuscripts & Talks
-#### Manuscripts
+### Publications & Talks
+#### Publications
 * [FlyBrainLab: Accelerating the Discovery of the Functional Logic of the Fruit Fly Brain in the Connectomic/Synaptomic Era](https://www.biorxiv.org/content/10.1101/2020.06.23.168161v2)
 * [The Fruit Fly Brain Observatory: From Structure to Function](https://www.biorxiv.org/content/10.1101/580290v1)
 
