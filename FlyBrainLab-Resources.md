@@ -45,9 +45,9 @@ _Coming soon_
 We’ve included a few publicly available datasets in the NeuroArch database for easy accessibility. Users
 can also load and use custom datasets with their local FlyBrainLab installations.
 Default datasets in the FlyBrainLab platform are:
-* FlyCircuit Adult Data (NTHU): [Reference](http://flycircuit.tw/)
+* FlyCircuit Adult Data (`v1.2`): [Reference](http://flycircuit.tw/)
 * Larva L1EM Data: [Reference](https://l1em.catmaid.virtualflybrain.org/)
-* Hemibrain Adult Data (`v1.1`): [Reference](https://www.janelia.org/project-team/flyem/hemibrain)
+* Hemibrain Adult Data (`v1.0.1`, `v1.1`, `v1.2`): [Reference](https://www.janelia.org/project-team/flyem/hemibrain)
 * Medulla 7 Column Data: [Reference](https://github.com/janelia-flyem/ConnectomeHackathon2015)
 
 Additionally, we provide a [**Datasets Version Tracker**](https://github.com/FlyBrainLab/datasets) which includes information about and download links for NeuroArch database.
