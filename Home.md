@@ -8,6 +8,8 @@ This wiki contains pages providing information on [Overview and Resources](https
 * **[Overview and Resources](https://github.com/FlyBrainLab/FlyBrainLab/wiki/FlyBrainLab-Resources)**
 * **[Installation](https://github.com/FlyBrainLab/FlyBrainLab/wiki/Installation)**
     * Adding New Servers
+* **[Using FlyBrainLab Full Installation](https://github.com/FlyBrainLab/FlyBrainLab/wiki/How-to-use-FlyBrainLab-Full-Installation)**
+    * Instruction for Using the Full Installation
 * **[Tips and Tricks](https://github.com/FlyBrainLab/FlyBrainLab/wiki/Tips-and-Tricks)**
     * Connecting Notebooks to Workspace
 * **[Troubleshooting](https://github.com/FlyBrainLab/FlyBrainLab/wiki/Troubleshooting)**
