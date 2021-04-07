@@ -41,11 +41,11 @@ Latest tutorials can be found in the [FlyBrainLab/Tutorials](https://github.com/
 
 #### Talks
 
-* [FlyBrainLab: Accelerating the Discovery of the Functional Logic of the Fruit Fly Brain in the Connectomic/Synaptomic Era.](https://youtu.be/vDNljzR69yo) Presented at [CNS*2020 Workshop: Tools and resources for developing and sharing models in computational neuroscience](https://neuralensemble.github.io/Networks_SIG/CNS2020.html).
-* [FlyBrainLab: An Interactive Computing Platform for Exploring the Drosophila Brain.](https://youtu.be/JF6CBoF_5Fs) Presented at [PyData Global 2020](https://global.pydata.org/).
-* [FlyBrainLab: Interactive Computing in the Connectomic/Synaptomic Era.](https://youtu.be/VC92aGzF4Ks) Presented at [JupyterCon 2020](https://jupytercon.com/).
-* [Comparative Study of Fruit Fly Brain Circuit Models with FlyBrainLab.](https://youtu.be/zIfqdFFF9x0) Presented at [neuromatch 3.0](https://neuromatch.io/conference).
-* [FlyBrainLab: a Complete Programming Environment for Discovering the Functional Logic of the Fruit Fly Brain.](https://www.dsiposters.com/posters/health-analytics-team-4) Presented at [Columbia University Data Science Institute Virtual Poster Sessions: Health Analytics Center](https://www.dsiposters.com/posters/health-analytics-team-4).
+* [July 22nd, 2020] [FlyBrainLab: Accelerating the Discovery of the Functional Logic of the Fruit Fly Brain in the Connectomic/Synaptomic Era.](https://youtu.be/vDNljzR69yo) Presented at [CNS*2020 Workshop: Tools and resources for developing and sharing models in computational neuroscience](https://neuralensemble.github.io/Networks_SIG/CNS2020.html).
+* [October 12th, 2020] [FlyBrainLab: Interactive Computing in the Connectomic/Synaptomic Era.](https://youtu.be/VC92aGzF4Ks) Presented at [JupyterCon 2020](https://jupytercon.com/).
+* [October 26th, 2020] [Comparative Study of Fruit Fly Brain Circuit Models with FlyBrainLab.](https://youtu.be/zIfqdFFF9x0) Presented at [neuromatch 3.0](https://neuromatch.io/conference).
+* [November 11th, 2020] [FlyBrainLab: An Interactive Computing Platform for Exploring the Drosophila Brain.](https://youtu.be/JF6CBoF_5Fs) Presented at [PyData Global 2020](https://global.pydata.org/).
+* [April 2nd, 2021] [FlyBrainLab: a Complete Programming Environment for Discovering the Functional Logic of the Fruit Fly Brain.](https://www.dsiposters.com/posters/health-analytics-team-4) Presented at [Columbia University Data Science Institute Virtual Poster Sessions: Health Analytics Center](https://www.dsiposters.com/posters/health-analytics-team-4).
 
 ### Datasets
 We’ve included a few publicly available datasets in the NeuroArch database for easy accessibility. Users
