@@ -35,11 +35,16 @@ Latest tutorials can be found in the [FlyBrainLab/Tutorials](https://github.com/
 
 ### Publications & Talks
 #### Publications
-* [Accelerating with FlyBrainLab the Discovery of the Functional Logic of the Drosophila Brain in the Connectomic Era](http://dx.doi.org/10.7554/eLife.62362)
-* [The Fruit Fly Brain Observatory: From Structure to Function](https://www.biorxiv.org/content/10.1101/580290v1)
+
+* Aurel A. Lazar et al., [Accelerating with FlyBrainLab the Discovery of the Functional Logic of the *Drosophila* Brain in the Connectomic and Synaptomic Era](https://doi.org/10.7554/eLife.62362), eLife 2021;10:e62362 doi: 10.7554/eLife.62362
+* Nikul H. Ukani et al., [The Fruit Fly Brain Observatory: From Structure to Function](https://doi.org/10.1101/580290), bioRxiv 2019; 580290; doi: 10.1101/580290
 
 #### Talks
-_Coming soon_
+
+* [FlyBrainLab: Accelerating the Discovery of the Functional Logic of the Fruit Fly Brain in the Connectomic/Synaptomic Era.](https://youtu.be/vDNljzR69yo) Presented at [CNS*2020 Workshop: Tools and resources for developing and sharing models in computational neuroscience](https://neuralensemble.github.io/Networks_SIG/CNS2020.html).
+* [FlyBrainLab: An Interactive Computing Platform for Exploring the Drosophila Brain.](https://youtu.be/JF6CBoF_5Fs) Presented at [PyData Global 2020](https://global.pydata.org/).
+* [FlyBrainLab: Interactive Computing in the Connectomic/Synaptomic Era.](https://youtu.be/VC92aGzF4Ks) Presented at [JupyterCon 2020](https://jupytercon.com/).
+* [Comparative Study of Fruit Fly Brain Circuit Models with FlyBrainLab.](https://youtu.be/zIfqdFFF9x0). Presented at [neuromatch 3.0](https://neuromatch.io/conference).
 
 ### Datasets
 We’ve included a few publicly available datasets in the NeuroArch database for easy accessibility. Users
