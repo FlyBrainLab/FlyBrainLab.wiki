@@ -44,7 +44,7 @@ python -m pip install git+https://github.com/mkturkcan/autobahn-sync.git \
                       neuromynerva
 ```
 
-, or remove your existing environment by typing
+, or remove your existing environment first by typing
 ```bash
 conda remove --name flybrainlab --all
 ```
