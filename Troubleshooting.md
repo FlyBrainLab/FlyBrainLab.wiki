@@ -36,7 +36,6 @@ Make sure that the error refers to packages in your FlyBrainLab environment (the
 ```bash
 conda create -n mynewflybrainlab python=3.7 -y
 conda activate mynewflybrainlab 
-# For Windows, use `activate mynewflybrainlab` instead
 python -m pip install git+https://github.com/mkturkcan/autobahn-sync.git \
                       git+https://github.com/FlyBrainLab/Neuroballad.git \
                       git+https://github.com/palash1992/GEM.git \
